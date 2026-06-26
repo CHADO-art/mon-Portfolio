@@ -4,7 +4,6 @@
 // ============================================
 
 // === Configuration ===
-// URL de votre API Django en production (laissez vide pour utiliser les données locales)
 const API_URL = "";
 
 // === Données locales des projets ===
@@ -25,7 +24,7 @@ const localProjects = [
         title: "Application Mobile de Suivi et Notification",
         description: "Interface mobile moderne connectée via des endpoints API sécurisés pour afficher des alertes systèmes et interagir avec les scripts du serveur backend.",
         technologies: ["Flutter", "React Native", "REST API"],
-        github: "#"
+        github: "https://chado-art.github.io/saveurs-du-togo/"
     }
 ];
 
