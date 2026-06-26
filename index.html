@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Felix Zandji — Concepteur Développeur Full-Stack & Administrateur Systèmes/Réseaux. Spécialisé en Django, architecture réseau et applications mobiles.">
+    <meta name="author" content="Felix Zandji">
+    <title>Felix Zandji | Ingénierie Systèmes, Réseaux & Développement Full-Stack</title>
+
+    <!-- Google Fonts — Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Overlay for mobile nav -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">FZ<span>.tech</span></div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse-dot"></span>
+                Disponible pour de nouveaux projets
+            </div>
+            <h1>Bonjour, je suis <span class="highlight">Felix Zandji</span></h1>
+            <h2>Concepteur Développeur Full-Stack & Administrateur Systèmes/Réseaux</h2>
+            <p>Spécialisé dans l'architecture d'applications robustes (Django / Mobile), l'automatisation de données et la sécurisation des infrastructures réseaux.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">
+                    <i class="fa-solid fa-rocket"></i> Voir mes projets
+                </a>
+                <a href="#contact" class="btn secondary">
+                    <i class="fa-solid fa-envelope"></i> Me contacter
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-header reveal">
+            <span class="section-tag">// à propos</span>
+            <h2 class="section-title">Qui suis-je ?</h2>
+            <p class="section-subtitle">Un passionné du code et des infrastructures</p>
+        </div>
+        <div class="about-container reveal">
+            <div class="about-text">
+                <p>Passionné par l'alliance entre le code et les infrastructures, j'interviens sur l'ensemble du cycle de vie d'un projet technologique : de la configuration sécurisée des serveurs jusqu'au développement d'interfaces web et mobiles dynamiques.</p>
+                <p>Mon approche logicielle repose sur l'efficacité de <strong>Django (Python)</strong> pour la gestion des données complexes et des scripts d'automatisation, couplée à la flexibilité d'architectures modernes interconnectées par API REST.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Années d'expérience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Projets réalisés</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Technologies maîtrisées</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="section-header reveal">
+            <span class="section-tag">// compétences</span>
+            <h2 class="section-title">Mes Compétences</h2>
+            <p class="section-subtitle">Un profil polyvalent entre développement et infrastructure</p>
+        </div>
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <div class="skill-icon">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+                <h3>Infrastructures & Réseaux</h3>
+                <ul>
+                    <li>Architecture & Routage réseau</li>
+                    <li>Sécurisation & VPN (OpenVPN)</li>
+                    <li>Supervision (Grafana, Prometheus)</li>
+                    <li>Virtualisation (VMware, GNS3)</li>
+                </ul>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Développement Full-Stack</h3>
+                <ul>
+                    <li>Backend robuste avec <strong>Django (Python)</strong></li>
+                    <li>Conception de points d'accès API REST</li>
+                    <li>Développement Mobile (Flutter / React Native)</li>
+                    <li>Gestion de bases de données relationnelles</li>
+                </ul>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3>Automation & Électronique</h3>
+                <ul>
+                    <li>Scripts d'automatisation Python</li>
+                    <li>Systèmes embarqués (Arduino)</li>
+                    <li>Intégration Matériel / Logiciel</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-header reveal">
+            <span class="section-tag">// projets</span>
+            <h2 class="section-title">Projets Récents</h2>
+            <p class="section-subtitle">Des réalisations concrètes mêlant code et infrastructure</p>
+        </div>
+        <div id="projects-container" class="projects-grid">
+            <!-- Loaded dynamically by script.js -->
+            <div class="loader">Chargement des projets techniques...</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+        <div class="section-header reveal">
+            <span class="section-tag">// contact</span>
+            <h2 class="section-title">Travaillons Ensemble</h2>
+            <p class="section-subtitle">Vous avez un projet ? Parlons-en !</p>
+        </div>
+        <div class="contact-container reveal">
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Votre email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" placeholder="Sujet" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Votre message ou description de votre projet..." required></textarea>
+                </div>
+                <button type="submit" class="btn primary full-width">
+                    <i class="fa-solid fa-paper-plane"></i> Envoyer le message
+                </button>
+            </form>
+            <div id="form-feedback"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Felix Zandji. Tous droits réservés.</p>
+        <div class="social-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
